@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Quantum Driver Fitting</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrapper">
+<header>
+    <img src="pictures/callaway-logo.png" alt="Callaway Logo">
+    <h1>Callaway Quantum Drivers 2026</h1>
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="drivers.html">Drivers</a>
+    <a href="comparison.html">Comparison</a>
+    <a href="fitting.html">Fitting</a>
+    <a href="about.html">About</a>
+</nav>
+<main>
+<h2>Driver Fitting Questionnaire</h2>
+<img class="page-picture" src="pictures/fitting.jpg" alt="Callaway Golf Fitting">
+<p>Finding the right driver can help improve your distance, accuracy, and consistency. Complete the form below to provide information about your golf game.</p>
+<form method="post" action="https://webdevbasics.net/scripts/javajam8.php">
+    <label for="myName">Name:</label>
+    <input type="text" name="myName" id="myName" required>
+
+    <label for="myEmail">Email:</label>
+    <input type="email" name="myEmail" id="myEmail" required>
+
+    <label for="handicap">Handicap:</label>
+    <input type="text" name="handicap" id="handicap">
+
+    <label for="speed">Driver Swing Speed:</label>
+    <select name="speed" id="speed">
+        <option>Unknown</option>
+        <option>Below 85 mph</option>
+        <option>85-95 mph</option>
+        <option>96-105 mph</option>
+        <option>106-115 mph</option>
+        <option>Above 115 mph</option>
+    </select>
+
+    <label for="flight">Typical Ball Flight:</label>
+    <select name="flight" id="flight">
+        <option>Straight</option>
+        <option>Draw</option>
+        <option>Fade</option>
+        <option>Hook</option>
+        <option>Slice</option>
+    </select>
+
+    <label for="goal">Main Goal:</label>
+    <select name="goal" id="goal">
+        <option>More Distance</option>
+        <option>More Forgiveness</option>
+        <option>Lower Spin</option>
+        <option>Reduce Slice</option>
+        <option>Better Accuracy</option>
+    </select>
+
+    <label for="driver">Preferred Driver:</label>
+    <select name="driver" id="driver">
+        <option>Not Sure</option>
+        <option>Quantum Max</option>
+        <option>Quantum Max D</option>
+        <option>Quantum Max Fast</option>
+        <option>Quantum Triple Diamond Max</option>
+        <option>Quantum Triple Diamond</option>
+    </select>
+
+    <label for="myComments">Additional Comments:</label>
+    <textarea name="myComments" id="myComments" rows="4"></textarea>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</form>
+<p>This questionnaire is for educational purposes and does not schedule an actual Callaway fitting.</p>
+</main>
+<footer>
+    Callaway Quantum Drivers 2026<br>
+    Created by Jeremy<br>
+    Student Web Development Project
+</footer>
+</div>
+</body>
+</html>
